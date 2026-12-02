@@ -1,6 +1,6 @@
 import { createContext, useState } from "react";
-import en from "../Language/en.json";
-import ar from "../Language/ar.json";
+import en from "../Translations/en.json";
+import ar from "../Translations/ar.json";
 
 const translations = { en, ar };
 
