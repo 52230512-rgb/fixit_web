@@ -20,5 +20,13 @@
   "prompt2": "Wi-Fi is connected but there is no internet",
   "prompt3": "My phone battery drains too quickly",
   "prompt4": "I keep getting this Windows error",
-  "prompt5": "An app crashes when I open it"
+  "prompt5": "An app crashes when I open it",
+  "imageAdd": "Add image",
+  "imageReplace": "Replace image",
+  "imageRemove": "Remove image",
+  "imagePreviewAlt": "Preview of the image you added",
+  "imageReady": "Ready to send with your message",
+  "imageFormats": "JPG, PNG or WebP, up to 5 MB",
+  "errImageType": "Please choose a JPG, PNG or WebP image.",
+  "errImageSize": "That image is larger than 5 MB."
 }
