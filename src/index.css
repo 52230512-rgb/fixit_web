@@ -1,4 +1,4 @@
-import './Style/Variables.css';
+@import "./Style/Variables.css";
 
 *,
 *::before,
