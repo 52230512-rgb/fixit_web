@@ -4,5 +4,21 @@
   "navLibrary": "My Library",
   "navSettings": "Settings",
   "langLabel": "العربية",
-  "langAria": "Switch language to Arabic"
+  "langAria": "Switch language to Arabic",
+  "heroBadge": "Bilingual AI tech assistant",
+  "heroTitle": "Describe it. Understand it. Fix it.",
+  "heroSub": "Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.",
+  "inputLabel": "What is the problem?",
+  "placeholder": "For example: my laptop suddenly became very slow...",
+  "beginner": "Beginner",
+  "advanced": "Advanced",
+  "levelAria": "Explanation level",
+  "start": "Start diagnosing",
+  "errEmpty": "Describe the problem first, then start.",
+  "tryLabel": "Or try one of these",
+  "prompt1": "My laptop suddenly became very slow",
+  "prompt2": "Wi-Fi is connected but there is no internet",
+  "prompt3": "My phone battery drains too quickly",
+  "prompt4": "I keep getting this Windows error",
+  "prompt5": "An app crashes when I open it"
 }
