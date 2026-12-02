@@ -1,4 +1,4 @@
-import { createContext, useState } from "react";
+import { createContext, useState, useEffect, useContext } from "react";
 import en from "../Translations/en.json";
 import ar from "../Translations/ar.json";
 
