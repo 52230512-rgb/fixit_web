@@ -2,6 +2,7 @@ import {useState}from "react";
 import {useNavigate} from "react-router-dom";
 import {Send} from "lucide-react";
 import {useLanguage} from "../../Context/context.jsx";
+import ImageUpload from '../ImageUpload/ImageUpload'
 import "./Hero.css";
 
 const promptKeys = [
@@ -18,6 +19,7 @@ function Hero() {
     const [problem, setProblem] = useState('');
     const [level, setLevel] = useState('beginner');
     const [showError, setShowError] = useState(false);
+    const [image, setImage] = useState(null);
     const handleChange = (event) => {
         setProblem(event.target.value);
         setShowError(false);
@@ -31,7 +33,7 @@ function Hero() {
             setShowError(true);
             return;
         }
-        navigate('/assistant', {state: {problem, level}});
+        navigate('/assistant', {state: {problem, level, image}});
     }
     return (
        <section className="hero">
@@ -56,6 +58,7 @@ function Hero() {
                     />
                     {showError &&(<div className="hero__error" role="alert">{t('errorMessage')}</div>)}
                     <div className="hero__actions">
+                          <ImageUpload image={image} onChange={setImage} />
                         <div className="hero__level" role="group" aria-label={t('levelAria')}>
                             <button 
                             className={level === 'beginner' ? 'hero__level-btn hero__level-btn--on' : 'hero__level-btn'}
@@ -77,6 +80,7 @@ function Hero() {
                             <Send size={18} aria-hidden="true"/>
                         </button>
                     </div>
+                    <p className="hero__hint">{t('imageFormats')}</p>
                   </div>
                 <div className="hero__prompts">
                  <div className="hero__prompts-label">{t('tryLabel')}</div>  
