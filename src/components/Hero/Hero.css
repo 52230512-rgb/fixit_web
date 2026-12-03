@@ -40,6 +40,10 @@
   max-width: var(--container);
   margin: 0 auto;
   padding: 56px 24px 72px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 48px;
 }
 
 .hero__badge {
@@ -210,4 +214,15 @@
   margin: 12px 0 0;
   font-size: 13px;
   color: var(--text-dim);
+}
+.hero__main {
+  flex: 1 1 520px;
+  min-width: 0;
+}
+
+.hero__preview {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
 }
