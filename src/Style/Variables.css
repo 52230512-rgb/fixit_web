@@ -25,6 +25,9 @@
   --radius: 16px;
   --radius-lg: 22px;
   --container: 1200px;
+
+    --card: #101730;
+    --icon-bg: #1d2850;
 }
 
 [dir='rtl'] {
