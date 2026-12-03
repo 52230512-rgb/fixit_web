@@ -4,6 +4,7 @@ import Assistant from './pages/Assistant/Assistant'
 import Library from './pages/Library/Library'
 import Settings from './pages/Settings/Settings'
 import Navbar from './components/Navbar/Navbar'
+import Footer from './components/Footer/Footer'
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Route path="/library" element={<Library />} />
       <Route path="/settings" element={<Settings />} />
     </Routes>
+    <Footer />
    </>
   )
 }
