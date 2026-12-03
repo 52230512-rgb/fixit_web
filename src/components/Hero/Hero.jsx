@@ -72,7 +72,7 @@ function Hero() {
               rows={3}
               value={problem}
               onChange={handleChange}
-              placeholder={t("Placeholder")}
+              placeholder={t("Describe your problem")}
             />
 
             {showError && (
