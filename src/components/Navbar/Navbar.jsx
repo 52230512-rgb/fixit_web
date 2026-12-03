@@ -41,6 +41,7 @@ function Navbar() {
         aria-label={t("langLabel")}
       >
         <Globe size={20} />
+        <span className="navbar__lang-text">{t("lang")}</span>
       </button>
     </header>
   );

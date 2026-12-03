@@ -9,10 +9,10 @@ function CtaBand() {
     <section className=" container cta-band">
         <div className="cta">
             <div className="cta__text">
-                <h2 className="cta__title">{t("cta.title")}</h2>
-                <p className="cta__sub">{t("cta.Sub")}</p>
+                <h2 className="cta__title">{t("Got something acting up?")}</h2>
+                <p className="cta__sub">{t("Start with one sentence. FixIt will take it from there")}</p>
             </div>
-            <Link to="/assistant" className="cta__btn">{t("cta.btn")}</Link>
+            <Link to="/assistant" className="cta__btn">{t("Describe a problem")}</Link>
         </div>
     </section>
   )

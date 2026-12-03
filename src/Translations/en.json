@@ -7,7 +7,7 @@
   "langAria": "Switch language to Arabic",
   "heroBadge": "Bilingual AI tech assistant",
   "heroTitle": "Describe it. Understand it. Fix it.",
-  "heroSub": "Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.",
+  "hero.sub": "Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.",
   "inputLabel": "What is the problem?",
   "placeholder": "For example: my laptop suddenly became very slow...",
   "beginner": "Beginner",
@@ -88,7 +88,11 @@
   "footContactTitle": "Contact",
   "footContact": "Questions or feedback? Contact details will be added here.",
   "footNoteTitle": "Good to know",
-  "footNote": "FixIt suggests likely causes and safe steps. It is not a live inspection of your device."
+  "footNote": "FixIt suggests likely causes and safe steps. It is not a live inspection of your device.",
+
+  "lang": "English"
+
+  
 
 }
 

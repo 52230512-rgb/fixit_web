@@ -26,7 +26,7 @@ function Categories() {
     navigate("/assistant", { state: { problem: t(`${prefix}Problem`) } });
   };
   return (
-    <Section title={t("catTitle")} subtitle={t("catSub")}>
+    <Section title={t("Popular categories")} subtitle={t("catSub")}>
       <div className="cards">
         {categories.map(({ prefix, Icon }) => (
           <button

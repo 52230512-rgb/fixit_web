@@ -5,9 +5,9 @@
   "navSettings": "الإعدادات",
   "langLabel": "English",
   "langAria": "تغيير اللغة إلى الإنجليزية",
-  "heroBadge": "مساعد تقني ذكي بلغتين",
-  "heroTitle": "اوصفها. افهمها. أصلحها.",
-  "heroSub": "احكِ لـ FixIt عن مشكلتك بكلماتك. بيسألك الأسئلة الصحيحة وبياخدك خطوة بخطوة للحل وبمستواك.",
+  "Bilingual AI tech assistant": "مساعد تقني ذكي بلغتين",
+  "Describe it.Understand it. Fix it.": "اوصفها. افهمها. أصلحها.",
+  "Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.": "احكِ لـ FixIt عن مشكلتك بكلماتك. بيسألك الأسئلة الصحيحة وبياخدك خطوة بخطوة للحل وبمستواك.",
   "inputLabel": "شو المشكلة؟",
   "placeholder": "مثلاً: اللابتوب صار بطيء فجأة...",
   "beginner": "مبتدئ",
@@ -31,7 +31,8 @@
   "errImageSize": "حجم الصورة أكبر من 5 ميغابايت.",
     "catTitle": "الفئات الشائعة",
   "catSub": "اختر نقطة بداية، أو اكتب مشكلتك بنفسك بالأعلى.",
-  "cat1Title": "اللابتوب والكمبيوتر",
+  "Popular categories": "اللابتوب والكمبيوتر",
+    "cat1Title": "اللابتوب والكمبيوتر",
   "cat1Desc": "بطيء، سخن، صوته عالي أو بيعلّق",
   "cat1Problem": "اللابتوب بطيء والمروحة صوتها عالي كتير",
   "cat2Title": "الواي فاي والشبكة",
@@ -81,15 +82,17 @@
   "mockOpt3": "حتى وهو مرتاح",
   "mockResult": "السبب المحتمل: عملية ثقيلة بالخلفية",
 
-  "ctaTitle": "في شي عم يعطّل عندك؟",
-  "ctaSub": "ابدأ بجملة وحدة، وFixIt بيكمل معك.",
-  "ctaBtn": "اوصف مشكلة",
+  "Got something acting up?": "في شي عم يعطّل عندك؟",
+  "Start with one sentence. FixIt will take it from there": "ابدأ بجملة وحدة، وFixIt بيكمل معك.",
+  "Describe a problem": "اوصف مشكلة",
 
   "footAbout": "مساعد تقني شخصي للمبتدئين والمحترفين، بالعربي والإنجليزي.",
   "footContactTitle": "تواصل معنا",
   "footContact": "عندك سؤال أو ملاحظة؟ تفاصيل التواصل رح تنضاف هون.",
   "footNoteTitle": "للعلم",
-  "footNote": "FixIt بيقترح أسباباً محتملة وخطوات آمنة. هو مش فحص مباشر لجهازك."
+  "footNote": "FixIt بيقترح أسباباً محتملة وخطوات آمنة. هو مش فحص مباشر لجهازك.",
+
+  "lang": "عربي"
 }
 
 

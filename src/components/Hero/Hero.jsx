@@ -53,12 +53,12 @@ function Hero() {
 
           <div className="hero__badge">
             <span className="hero__badge-dot" />
-            <span>{t("hero.badge")}</span>
+            <span>{t("Bilingual AI tech assistant")}</span>
           </div>
 
-          <h1 className="hero__title">{t("hero.title")}</h1>
+          <h1 className="hero__title">{t("Describe it.Understand it. Fix it.")}</h1>
 
-          <p className="hero__subtitle">{t("hero.sub")}</p>
+          <p className="hero__subtitle">{t("Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.")}</p>
 
           <div className="hero__card">
 
