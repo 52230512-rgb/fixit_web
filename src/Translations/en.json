@@ -29,7 +29,6 @@
   "imageFormats": "JPG, PNG or WebP, up to 5 MB",
   "errImageType": "Please choose a JPG, PNG or WebP image.",
   "errImageSize": "That image is larger than 5 MB.",
-    "catTitle": "Popular categories",
   "catSub": "Pick a starting point, or write your own problem above.",
   "cat1Title": "Laptop and PC",
   "cat1Desc": "Slow, hot, loud or freezing",
@@ -72,5 +71,24 @@
   "feat5Title": "Saved solutions",
   "feat5Desc": "Keep fixes that worked and find old conversations fast.",
   "feat6Title": "Honest and careful",
-  "feat6Desc": "Warns before risky steps and says when it is not sure."
+  "feat6Desc": "Warns before risky steps and says when it is not sure.",
+    "mockHeader": "FixIt Assistant",
+  "mockUser": "My laptop is overheating and the fan is very loud.",
+  "mockBot": "Let us narrow it down. When does it get hot?",
+  "mockOpt1": "Simple apps like a browser",
+  "mockOpt2": "Games or heavy programs",
+  "mockOpt3": "Even when idle",
+  "mockResult": "Likely cause: heavy background process",
+
+  "ctaTitle": "Got something acting up?",
+  "ctaSub": "Start with one sentence. FixIt will take it from there.",
+  "ctaBtn": "Describe a problem",
+
+  "footAbout": "A personal tech assistant for beginners and professionals, in English and Arabic.",
+  "footContactTitle": "Contact",
+  "footContact": "Questions or feedback? Contact details will be added here.",
+  "footNoteTitle": "Good to know",
+  "footNote": "FixIt suggests likely causes and safe steps. It is not a live inspection of your device."
+
 }
+

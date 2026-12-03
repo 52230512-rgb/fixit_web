@@ -28,6 +28,9 @@
 
     --card: #101730;
     --icon-bg: #1d2850;
+
+      --ok-bg: #12303a;
+      --ok-text: #bff5e5;
 }
 
 [dir='rtl'] {
