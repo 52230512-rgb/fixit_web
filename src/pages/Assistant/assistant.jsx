@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useLocation } from "react-router-dom";
-import { useLanguage } from "../../context/LanguageContext";
+import { useLanguage } from "../../Context/context";
 import "./Assistant.css";
 function assistant() {
   const { t } = useLanguage();
@@ -8,7 +8,7 @@ function assistant() {
   const incoming = location.state;
 
   const [messages, setMessages] = useState(() =>
-    incomig?.problem
+    incoming?.problem
       ? [
           {
             id: 1,
