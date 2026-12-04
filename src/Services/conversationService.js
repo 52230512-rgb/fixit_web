@@ -1,4 +1,4 @@
-export function createMessage({roel, text, image = null}) {
+export function createMessage({role, text, image = null}) {
     return{
         id: crypto.randomUUID(),
         role,
@@ -18,5 +18,5 @@ export function createConversation (firstMessage = null){
 export function getConversationTitle(conversation, fallback){
     const first = conversation.messages[0]
     if(!first) return fallback
-    return first.text.length > 40 ? first.text.slice(0.40)+ '...' : first.text
+    return first.text.length > 40 ? first.text.slice(0,40)+ '...' : first.text
 }

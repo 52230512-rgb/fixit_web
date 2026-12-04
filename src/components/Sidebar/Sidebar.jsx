@@ -3,7 +3,7 @@ import { useLanguage } from "../../Context/context";
 import { getConversationTitle } from "../../services/conversationService";
 import "./Sidebar.css";
 
-function Sidebar({ converation, activeID, onSelect, onNew }) {
+function Sidebar({ conversations, activeId, onSelect, onNew }) {
   const { t } = useLanguage();
 
   return (
@@ -14,20 +14,20 @@ function Sidebar({ converation, activeID, onSelect, onNew }) {
       </button>
       <div className="sidebar__label">{t("recent")}</div>
       <ul className="sidebar__list">
-        {converation.map((converation) => {
-          const isActive = converation.id === activeID;
+        {conversations.map((conversation) => {
+          const isActive = conversation.id === activeId;
           return (
-            <li key={converation.id}>
+            <li key={conversation.id}>
               <button
                 className={
                   isActive
                     ? "sidebar__item sidebar__item--active"
                     : "sidebar__item"
                 }
-                onClick={() => onSelect(converation.id)}
+                onClick={() => onSelect(conversation.id)}
                 aria-current={isActive ? "true" : undefined}
               >
-                {getConversationTitle(converation, t("chatUntitled"))}
+                {getConversationTitle(conversation, t("chatUntitled"))}
               </button>
             </li>
           );
