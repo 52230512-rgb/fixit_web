@@ -10,19 +10,6 @@
   gap: 16px;
 }
 
-.assistant__sidebar {
-  flex: 1 1 260px;
-  max-width: 290px;
-  min-width: 0;
-  padding: 16px;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--border-soft);
-  background: var(--card);
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
 .assistant__new {
   min-height: 46px;
   border: 0;
