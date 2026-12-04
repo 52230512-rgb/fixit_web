@@ -9,26 +9,6 @@
   align-items: stretch;
   gap: 16px;
 }
-
-.assistant__new {
-  min-height: 46px;
-  border: 0;
-  border-radius: 12px;
-  background: var(--accent);
-  color: var(--text-strong);
-  font-size: 15px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.assistant__recent {
-  padding: 0 6px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.4px;
-  color: var(--text-dim);
-}
-
 .assistant__chat {
   flex: 999 1 520px;
   min-width: 0;
@@ -79,10 +59,4 @@
 .assistant__composer {
   padding: 14px 16px 16px;
   border-top: 1px solid var(--border-soft);
-}
-
-@media (max-width: 860px) {
-  .assistant__sidebar {
-    max-width: none;
-  }
 }
