@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation} from 'react-router-dom'
 import Home from './pages/Home/Home'
 import Assistant from './pages/Assistant/Assistant'
 import Library from './pages/Library/Library'
@@ -7,6 +7,8 @@ import Navbar from './components/Navbar/Navbar'
 import Footer from './components/Footer/Footer'
 
 function App() {
+   const { pathname } = useLocation()
+  const hideFooter = pathname.startsWith('/assistant')
   return (
      <>
     <Navbar />
@@ -16,9 +18,10 @@ function App() {
       <Route path="/library" element={<Library />} />
       <Route path="/settings" element={<Settings />} />
     </Routes>
-    <Footer />
+      {!hideFooter && <Footer />}
    </>
   )
 }
+
 
 export default App

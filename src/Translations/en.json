@@ -89,10 +89,14 @@
   "footContact": "Questions or feedback? Contact details will be added here.",
   "footNoteTitle": "Good to know",
   "footNote": "FixIt suggests likely causes and safe steps. It is not a live inspection of your device.",
-
-  "lang": "English"
+  "lang": "English",
+  "newChat": "New chat",
+  "recent": "Recent",
+  "headerNote": "Likely causes, not a live check of your device",
+  "chatUntitled": "New conversation"
+}
 
   
 
-}
+
 
