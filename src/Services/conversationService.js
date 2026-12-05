@@ -9,7 +9,7 @@ export function createMessage({role, text, image = null, ...extra}) {
 }
 
 export function createConversation (firstMessage = null){
-    const now = DataTransfer.now()
+    const now = Date.now()
     return{
         id: crypto.randomUUID(),
         createAt: now,

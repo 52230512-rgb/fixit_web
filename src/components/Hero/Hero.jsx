@@ -1,20 +1,12 @@
-
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Send } from "lucide-react";
 import { useLanguage } from "../../Context/context.jsx";
 import ChatPreview from "../ChatPreview/ChatPreview";
 import ImageUpload from "../ImageUpload/ImageUpload";
+import LevelToggle from "../Common/LevelToggle.jsx";
 import "./Hero.css";
-import LevelToggle from "../Common/LeveLToggle.jsx";
-
-const promptKeys = [
-  "prompt1",
-  "prompt2",
-  "prompt3",
-  "prompt4",
-  "prompt5"
-];
+const promptKeys = ["prompt1", "prompt2", "prompt3", "prompt4", "prompt5"];
 
 function Hero() {
   const { t } = useLanguage();
@@ -42,27 +34,30 @@ function Hero() {
     }
 
     navigate("/assistant", {
-      state: { problem, level, image }
+      state: { problem, level, image },
     });
   };
 
   return (
     <section className="hero">
       <div className="hero__content">
-
         <div className="hero__main">
-
           <div className="hero__badge">
             <span className="hero__badge-dot" />
             <span>{t("Bilingual AI tech assistant")}</span>
           </div>
 
-          <h1 className="hero__title">{t("Describe it.Understand it. Fix it.")}</h1>
+          <h1 className="hero__title">
+            {t("Describe it.Understand it. Fix it.")}
+          </h1>
 
-          <p className="hero__subtitle">{t("Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.")}</p>
+          <p className="hero__subtitle">
+            {t(
+              "Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.",
+            )}
+          </p>
 
           <div className="hero__card">
-
             <label htmlFor="problem" className="hero__label">
               {t("inputLabel")}
             </label>
@@ -83,81 +78,63 @@ function Hero() {
             )}
 
             <div className="hero__actions">
+              <ImageUpload image={image} onChange={setImage} />
 
-              <ImageUpload
-                image={image}
-                onChange={setImage}
-              />
-
-              <LevelToggle value = {level} onChange = {setLevel}/>
-                <button
-                  className={
-                    level === "beginner"
-                      ? "hero__level-btn hero__level-btn--on"
-                      : "hero__level-btn"
-                  }
-                  aria-pressed={level === "beginner"}
-                  onClick={() => setLevel("beginner")}
-                >
-                  {t("beginner")}
-                </button>
-
-                <button
-                  className={
-                    level === "advanced"
-                      ? "hero__level-btn hero__level-btn--on"
-                      : "hero__level-btn"
-                  }
-                  aria-pressed={level === "advanced"}
-                  onClick={() => setLevel("advanced")}
-                >
-                  {t("advanced")}
-                </button>
-              </div>
-
+              <LevelToggle value={level} onChange={setLevel} />
               <button
-                className="hero__start"
-                onClick={handleStart}
+                className={
+                  level === "beginner"
+                    ? "hero__level-btn hero__level-btn--on"
+                    : "hero__level-btn"
+                }
+                aria-pressed={level === "beginner"}
+                onClick={() => setLevel("beginner")}
               >
-                <span>{t("start")}</span>
-                <Send size={18} aria-hidden="true" />
+                {t("beginner")}
               </button>
 
+              <button
+                className={
+                  level === "advanced"
+                    ? "hero__level-btn hero__level-btn--on"
+                    : "hero__level-btn"
+                }
+                aria-pressed={level === "advanced"}
+                onClick={() => setLevel("advanced")}
+              >
+                {t("advanced")}
+              </button>
             </div>
 
-            <p className="hero__hint">
-              {t("imageFormats")}
-            </p>
-
+            <button className="hero__start" onClick={handleStart}>
+              <span>{t("start")}</span>
+              <Send size={18} aria-hidden="true" />
+            </button>
           </div>
 
-          <div className="hero__prompts">
+          <p className="hero__hint">{t("imageFormats")}</p>
+        </div>
 
-            <div className="hero__prompts-label">
-              {t("tryLabel")}
-            </div>
+        <div className="hero__prompts">
+          <div className="hero__prompts-label">{t("tryLabel")}</div>
 
-            <div className="hero__prompts-list">
-              {promptKeys.map((key) => (
-                <button
-                  key={key}
-                  className="hero__prompt"
-                  onClick={() => handlePrompt(t(key))}
-                >
-                  {t(key)}
-                </button>
-              ))}
-            </div>
-
+          <div className="hero__prompts-list">
+            {promptKeys.map((key) => (
+              <button
+                key={key}
+                className="hero__prompt"
+                onClick={() => handlePrompt(t(key))}
+              >
+                {t(key)}
+              </button>
+            ))}
           </div>
-
         </div>
+      </div>
 
-        <div className="hero__preview">
-          <ChatPreview />
-        </div>
-
-      
+      <div className="hero__preview">
+        <ChatPreview />
+      </div>
     </section>
   );
 }

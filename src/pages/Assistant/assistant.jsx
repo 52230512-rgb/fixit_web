@@ -2,14 +2,14 @@ import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { useLanguage } from "../../Context/context";
 import Sidebar from "../../components/Sidebar/Sidebar";
-import LevelToggle from "../components/Common/LevelToggle";
 import MessageList from "../../components/Chat/MessageList";
+import LevelToggle from "../../components/Common/LevelToggle";
 import {
   createConversation,
   createMessage,
   getConversationTitle,
 } from "../../services/conversationService";
-import { getReply } from "../../services/chatService";
+import { getReply } from "../../Servicess/chatService";
 import "./Assistant.css";
 
 function Assistant() {
