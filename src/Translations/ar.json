@@ -7,7 +7,7 @@
   "langAria": "تغيير اللغة إلى الإنجليزية",
   "Bilingual AI tech assistant": "مساعد تقني ذكي بلغتين",
   "Describe it.Understand it. Fix it.": "اوصفها. افهمها. أصلحها.",
-  "Tell FixIt what is going wrong in your own words. It asks the right questions and walks you to a fix at your level.": "احكِ لـ FixIt عن مشكلتك بكلماتك. بيسألك الأسئلة الصحيحة وبياخدك خطوة بخطوة للحل وبمستواك.",
+  "Tell FixIt what is going wrong in your own words. It asks the right questions, reads your screenshots, and walks you to a fix at your level. What is the problem?": "احكِ لـ FixIt عن مشكلتك بكلماتك. بيسألك الأسئلة الصحيحة وبياخدك خطوة بخطوة للحل وبمستواك.",
   "inputLabel": "شو المشكلة؟",
   "Describe your problem": "اوصف العطل",
   "beginner": "مبتدئ",
@@ -139,6 +139,7 @@
   "send": "إرسال",
     "errReply": "صار خطأ وإحنا عم نجيب الجواب. جرّب مرة تانية.",
   "retry": "حاول مرة تانية"
+
 }
 
 

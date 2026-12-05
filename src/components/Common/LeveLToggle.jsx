@@ -1,4 +1,5 @@
 import { useLanguage } from "../../Context/context";
+import "./LevelToggle.css";
 
 const levels = ["beginner", "advanced"];
 
@@ -22,4 +23,5 @@ function LevelToggle({ value, onChange }) {
     </div>
   );
 }
+
 export default LevelToggle;
