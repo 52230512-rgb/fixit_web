@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 import { useLanguage } from "../../Context/context";
 import Sidebar from "../../components/Sidebar/Sidebar";
 import LevelToggle from "../../components/Common/LeveLToggle";
+import MessageList from "../../components/Chat/MessageList";
 import {
   createConversation,
   createMessage,
@@ -57,13 +58,7 @@ function Assistant() {
             </div>
             <LevelToggle value={level} onChange={setLevel}/>
           </header>
-          <div className="assistant__messages">
-            {messages.map((message) => (
-              <div key={message.id}>
-                {message.role} : {message.text}{" "}
-              </div>
-            ))}
-          </div>
+          <MessageList messages={messages} />
 
           <div className="assistant__composer">...</div>
         </section>
