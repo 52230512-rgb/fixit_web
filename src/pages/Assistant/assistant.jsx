@@ -108,7 +108,7 @@ function Assistant() {
         <section className="assistant__chat">
           <header className="assistant__header">
             <div>
-              <h1 className="assistant__title">
+              <h1 className="assistant__title" dir="auto">
                 {getConversationTitle(activeConversation, t("chatUntitled"))}
               </h1>
               <div className="assistant__note">{t("headerNote")}</div>

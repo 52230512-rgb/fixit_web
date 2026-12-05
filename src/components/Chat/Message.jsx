@@ -13,7 +13,7 @@ function Message({ message, onOption, optionsDisabled, selectedId, level }) {
           {message.image && (
             <img className="message__image" src={message.image.url} alt={t('imgAlt')} />
           )}
-          <div className="message__text">{message.text}</div>
+          <div className="message__text" dir="auto">{message.text}</div>
         </div>
       </div>
     )
@@ -36,6 +36,7 @@ function Message({ message, onOption, optionsDisabled, selectedId, level }) {
         {message.options.map((option) => (
           <button
             key={option.id}
+            dir="auto"
             className={
               selectedId === option.id
                 ? 'message__option message__option--selected'
