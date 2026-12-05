@@ -134,7 +134,9 @@
   "sol_change_s3": "Do not uninstall anything yet. Tell me what changed and I will help you decide safely.",
   "sol_change_extra": "Run it in PowerShell to list the five most recently installed updates.",
     "composerPlaceholder": "Send a message...",
-  "send": "Send"
+  "send": "Send",
+    "errReply": "Something went wrong while getting the answer. Please try again.",
+  "retry": "Try again"
 }
 
   

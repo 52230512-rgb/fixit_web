@@ -1,9 +1,10 @@
 import { useEffect, useRef } from "react";
 import { useLanguage } from "../../Context/context";
 import Message from "./Message";
+import { RotateCcw } from 'lucide-react'
 import "./MessageList.css";
 
-function MessageList({ messages, isTyping, onOption, level }) {
+function MessageList({ messages, isTyping, onOption, level, hasError, onRetry }) {
   const { t } = useLanguage();
   const listRef = useRef(null);
 
@@ -13,7 +14,7 @@ function MessageList({ messages, isTyping, onOption, level }) {
   }, [messages, isTyping]);
 
   return (
-    <div className="messages" ref={listRef}>
+    <div className="messages" ref={listRef} role="log" aria-live="polite">
       {messages.length === 0 ? (
         <div className="messages__empty">
           <h2 className="messages__empty-title">{t("emptyTitle")}</h2>
@@ -40,6 +41,15 @@ function MessageList({ messages, isTyping, onOption, level }) {
           <span />
           <span />
           <span />
+                 {hasError && (
+        <div className="messages__error" role="alert">
+          <span>{t('errReply')}</span>
+          <button className="messages__retry" onClick={onRetry}>
+            <RotateCcw size={16} aria-hidden="true" />
+            <span>{t('retry')}</span>
+          </button>
+        </div>
+      )}
         </div>
       )}
     </div>

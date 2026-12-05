@@ -31,6 +31,7 @@ function Assistant() {
   const [activeId, setActiveId] = useState(() => conversations[0].id);
   const [level, setLevel] = useState(incoming?.level ?? "beginner");
   const [typingId, setTypingId] = useState(null);
+  const [failed, setFailed] = useState(null)
   const startedRef = useRef(false);
 
   const activeConversation = conversations.find((c) => c.id === activeId);
@@ -49,15 +50,22 @@ function Assistant() {
     );
   };
 
-  const requestReply = async (conversationId, history) => {
-    setTypingId(conversationId);
+    const requestReply = async (conversationId, history) => {
+    setFailed(null)
+    setTypingId(conversationId)
     try {
-      const reply = await getReply({ messages: history, lang, level });
-      addMessage(conversationId, createMessage({ role: "bot", ...reply }));
+      const reply = await getReply({ messages: history, lang, level })
+      addMessage(conversationId, createMessage({ role: 'bot', ...reply }))
+    } catch {
+      setFailed({ conversationId, history })
     } finally {
-      setTypingId(null);
+      setTypingId(null)
     }
-  };
+  }
+
+ const handleRetry = () => {
+    if (failed) requestReply(failed.conversationId, failed.history)
+  }
 
   useEffect(() => {
     if (startedRef.current) return;
@@ -113,6 +121,8 @@ function Assistant() {
             isTyping={typingId === activeId}
             onOption={handleOption}
             level={level}
+            hasError={failed?.conversationId===activeId}
+            onRetry={handleRetry}
           />
 
           <div className="assistant__composer"><ChatInput onSend={handleSend} disabled={isTyping} /></div>
