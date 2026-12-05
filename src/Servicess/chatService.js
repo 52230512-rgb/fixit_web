@@ -1,6 +1,12 @@
 import en from '../Translations/en.json'
 import ar from '../Translations/ar.json'
 
+const COMMANDS = {
+  always: 'Get-Process | Sort-Object CPU -Descending | Select-Object -First 5',
+  app: "Get-WinEvent -FilterHashtable @{LogName='Application'; Level=2} -MaxEvents 5",
+  change: 'Get-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 5',
+}
+
 const dictionaries = { en, ar }
 
 const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
@@ -27,7 +33,16 @@ export async function getReply({ messages, lang }) {
   }
 
   if (last.answerId) {
-    return { type: 'text', text: d[`cause_${last.answerId}`] }
+    const id = last.answerId
+    return {  type: 'solution',
+      text: d[`sol_${id}_cause`],
+      solution: {
+        cause: d[`sol_${id}_cause`],
+        steps: [1, 2, 3].map((n) => d[`sol_${id}_s${n}`]),
+        cmd: COMMANDS[id],
+        extra: d[`sol_${id}_extra`],
+      },
+   }
   }
 
   return { type: 'text', text: d.demoReply }

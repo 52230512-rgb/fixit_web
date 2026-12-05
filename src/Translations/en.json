@@ -106,7 +106,33 @@
   "cause_always": "Since it happens all the time, a background process or a system-level issue is likely. Next I would check what is running in the background.",
   "cause_app": "Since it is tied to one app, the problem is likely in that app or its settings. Next I would check that it is up to date and try restarting it.",
   "cause_change": "Since it began after a change, that update or new software is the likely trigger. Next I would check what changed and whether it can be rolled back safely.",
-  "demoReply": "This is a demo reply. The real assistant will answer here once the backend is connected."
+  "demoReply": "This is a demo reply. The real assistant will answer here once the backend is connected.",
+    "nextStep": "Next step",
+  "copy": "Copy",
+  "copied": "Copied",
+  "save": "Save",
+  "saved": "Saved",
+  "helpful": "Helpful",
+  "notHelpful": "Not helpful",
+  "solDisclaimer": "These are likely causes based on what you told me, not a live check of your device.",
+
+  "sol_always_cause": "Likely cause: a background process or a system-level issue.",
+  "sol_always_s1": "Press Ctrl + Shift + Esc to open Task Manager.",
+  "sol_always_s2": "Click the CPU column to sort, and look for an app using a lot while you are idle.",
+  "sol_always_s3": "If you do not recognize it, tell me its name before you end it.",
+  "sol_always_extra": "Run it in PowerShell to list the five processes with the most CPU time.",
+
+  "sol_app_cause": "Likely cause: that app is outdated, misconfigured, or has a corrupted setting.",
+  "sol_app_s1": "Close the app completely, then open it again.",
+  "sol_app_s2": "Check for an update for the app and install it.",
+  "sol_app_s3": "If it still happens, restart your device and try once more.",
+  "sol_app_extra": "Run it in PowerShell to see the last five application errors, and share the app name with me.",
+
+  "sol_change_cause": "Likely cause: a recent update or new software changed something.",
+  "sol_change_s1": "Think about what you installed or updated right before it started.",
+  "sol_change_s2": "Open Settings > Windows Update > Update history and look at the latest entries.",
+  "sol_change_s3": "Do not uninstall anything yet. Tell me what changed and I will help you decide safely.",
+  "sol_change_extra": "Run it in PowerShell to list the five most recently installed updates."
 }
 
   
