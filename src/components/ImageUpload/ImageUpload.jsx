@@ -6,7 +6,7 @@ import './ImageUpload.css'
 const ALLOWED_TYPES = ['image/png', 'image/jpeg', 'image/webp']
 const MAX_SIZE_MB = 5
 
-function ImageUpload({ image, onChange }) {
+function ImageUpload({ image, onChange, iconOnly = false}) {
   const { t } = useLanguage()
   const inputRef = useRef(null)
   const [error, setError] = useState('')
@@ -77,9 +77,13 @@ function ImageUpload({ image, onChange }) {
         hidden
       />
 
-      <button className="upload__add" onClick={() => inputRef.current.click()}>
-        <ImagePlus size={18} aria-hidden="true" />
-        <span>{image ? t('imageReplace') : t('imageAdd')}</span>
+       <button
+        className={iconOnly ? 'upload__add upload__add--icon' : 'upload__add'}
+        onClick={() => inputRef.current.click()}
+        aria-label={image ? t('imageReplace') : t('imageAdd')}
+      >
+        <ImagePlus size={iconOnly ? 20 : 18} aria-hidden="true" />
+        {!iconOnly && <span>{image ? t('imageReplace') : t('imageAdd')}</span>}
       </button>
     </>
   )

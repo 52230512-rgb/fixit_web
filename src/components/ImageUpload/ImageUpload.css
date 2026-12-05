@@ -73,3 +73,10 @@
   font-weight: 500;
   cursor: pointer;
 }
+.upload__add--icon {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  justify-content: center;
+}

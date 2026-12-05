@@ -134,7 +134,9 @@
   "sol_change_s1": "تذكّر شو نزّلت أو حدّثت قبل ما تبلّش المشكلة.",
   "sol_change_s2": "افتح الإعدادات > Windows Update > Update history وشوف آخر التحديثات.",
   "sol_change_s3": "لا تحذف أي شي هلأ. احكيلي شو تغيّر وبساعدك تقرر بأمان.",
-  "sol_change_extra": "شغّله بـ PowerShell ليعرض آخر خمس تحديثات تنزّلت."
+  "sol_change_extra": "شغّله بـ PowerShell ليعرض آخر خمس تحديثات تنزّلت.",
+    "composerPlaceholder": "اكتب رسالة...",
+  "send": "إرسال"
 }
 
 

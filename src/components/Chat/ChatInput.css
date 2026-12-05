@@ -1,0 +1,45 @@
+.composer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.composer__input {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 46px;
+  max-height: 120px;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 12px;
+  resize: none;
+  background: var(--bg-section);
+  color: var(--text-strong);
+  font-size: 15px;
+  line-height: 1.4;
+  field-sizing: content;
+}
+
+.composer__send {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--text-strong);
+  cursor: pointer;
+}
+
+.composer__send:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+[dir='rtl'] .composer__send svg {
+  transform: scaleX(-1);
+}

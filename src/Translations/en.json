@@ -132,7 +132,9 @@
   "sol_change_s1": "Think about what you installed or updated right before it started.",
   "sol_change_s2": "Open Settings > Windows Update > Update history and look at the latest entries.",
   "sol_change_s3": "Do not uninstall anything yet. Tell me what changed and I will help you decide safely.",
-  "sol_change_extra": "Run it in PowerShell to list the five most recently installed updates."
+  "sol_change_extra": "Run it in PowerShell to list the five most recently installed updates.",
+    "composerPlaceholder": "Send a message...",
+  "send": "Send"
 }
 
   

@@ -4,6 +4,7 @@ import { useLanguage } from "../../Context/context";
 import Sidebar from "../../components/Sidebar/Sidebar";
 import MessageList from "../../components/Chat/MessageList";
 import LevelToggle from "../../components/Common/LeveLToggle";
+import ChatInput from "../../components/Chat/ChatInput";
 import {
   createConversation,
   createMessage,
@@ -37,7 +38,7 @@ function Assistant() {
   const sortedConversations = [...conversations].sort(
     (a, b) => b.updatedAt - a.updatedAt,
   );
-
+  const isTyping = typingId === activeId
   const addMessage = (conversationId, message) => {
     setConversations((current) =>
       current.map((c) =>
@@ -63,7 +64,6 @@ function Assistant() {
     startedRef.current = true;
     const first = conversations[0];
     if (first.messages.length > 0) requestReply(first.id, first.messages);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleOption = (option) => {
@@ -75,7 +75,11 @@ function Assistant() {
     addMessage(activeId, answer);
     requestReply(activeId, [...messages, answer]);
   };
-
+    const handleSend = ({ text, image }) => {
+    const message = createMessage({ role: 'user', text: text || t('imgAlt'), image })
+    addMessage(activeId, message)
+    requestReply(activeId, [...messages, message])
+  }
   const handleNewChat = () => {
     if (messages.length === 0) return;
     const fresh = createConversation();
@@ -111,7 +115,7 @@ function Assistant() {
             level={level}
           />
 
-          <div className="assistant__composer">...</div>
+          <div className="assistant__composer"><ChatInput onSend={handleSend} disabled={isTyping} /></div>
         </section>
       </div>
     </main>
