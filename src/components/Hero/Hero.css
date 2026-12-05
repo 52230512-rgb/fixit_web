@@ -132,32 +132,6 @@
   gap: 12px;
 }
 
-.hero__level {
-  display: flex;
-  padding: 4px;
-  border-radius: 12px;
-  background: var(--bg-section);
-  border: 1px solid var(--border-soft);
-}
-
-.hero__level-btn {
-  min-height: 36px;
-  padding: 0 16px;
-  border: 0;
-  border-radius: 9px;
-  background: transparent;
-  color: var(--text-muted);
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.hero__level-btn--on {
-  background: var(--accent);
-  color: var(--text-strong);
-  font-weight: 600;
-}
-
 .hero__start {
   margin-inline-start: auto;
   display: flex;

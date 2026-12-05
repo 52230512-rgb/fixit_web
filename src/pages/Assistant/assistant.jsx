@@ -2,11 +2,12 @@ import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { useLanguage } from "../../Context/context";
 import Sidebar from "../../components/Sidebar/Sidebar";
+import LevelToggle from "../../components/Common/LeveLToggle";
 import {
   createConversation,
   createMessage,
   getConversationTitle,
-} from "../../Services/conversationService";
+} from "../../services/conversationService";
 import "./Assistant.css";
 
 function Assistant() {
@@ -25,7 +26,7 @@ function Assistant() {
     return [createConversation(first)];
   });
   const [activeId, setActiveId] = useState(() => conversations[0].id);
-  const [level] = useState(incoming?.level ?? "beginner");
+  const [level, setLevel] = useState(incoming?.level ?? "beginner");
 
   const activeConversation = conversations.find((c) => c.id === activeId);
   const messages = activeConversation.messages;
@@ -54,7 +55,7 @@ function Assistant() {
               </h1>
               <div className="assistant__note">{t("headerNote")}</div>
             </div>
-            <div className="assistant__level-debug">{level}</div>
+            <LevelToggle value={level} onChange={setLevel}/>
           </header>
           <div className="assistant__messages">
             {messages.map((message) => (

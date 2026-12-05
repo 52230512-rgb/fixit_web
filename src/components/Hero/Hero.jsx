@@ -6,6 +6,7 @@ import { useLanguage } from "../../Context/context.jsx";
 import ChatPreview from "../ChatPreview/ChatPreview";
 import ImageUpload from "../ImageUpload/ImageUpload";
 import "./Hero.css";
+import LevelToggle from "../Common/LeveLToggle.jsx";
 
 const promptKeys = [
   "prompt1",
@@ -88,11 +89,7 @@ function Hero() {
                 onChange={setImage}
               />
 
-              <div
-                className="hero__level"
-                role="group"
-                aria-label={t("levelAria")}
-              >
+              <LevelToggle value = {level} onChange = {setLevel}/>
                 <button
                   className={
                     level === "beginner"
@@ -160,7 +157,7 @@ function Hero() {
           <ChatPreview />
         </div>
 
-      </div>
+      
     </section>
   );
 }

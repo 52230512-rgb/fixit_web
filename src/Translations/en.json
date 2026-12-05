@@ -93,7 +93,10 @@
   "newChat": "New chat",
   "recent": "Recent",
   "headerNote": "Likely causes, not a live check of your device",
-  "chatUntitled": "New conversation"
+  "chatUntitled": "New conversation",
+    "emptyTitle": "What is going wrong?",
+  "emptySub": "Describe the problem below, or attach a screenshot of the error.",
+  "imgAlt": "Attached image" 
 }
 
   
