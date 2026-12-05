@@ -1,0 +1,136 @@
+.solution {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 18px;
+  border-radius: 18px;
+  border-start-start-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.solution__tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--ok-bg);
+  color: var(--ok-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.solution__cause {
+  margin: 10px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.solution__steps {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.solution__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.solution__num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--text-strong);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.solution__advanced {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--bg-section);
+  border: 1px solid var(--border-soft);
+}
+
+.solution__adv-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dim);
+}
+
+.solution__cmd {
+  display: block;
+  margin-top: 4px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.solution__extra {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.solution__note {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.solution__actions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.solution__spacer {
+  flex: 1 1 auto;
+}
+
+.solution__btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.solution__btn--icon {
+  min-width: 40px;
+  padding: 0;
+  justify-content: center;
+}
+
+.solution__btn--on {
+  border-color: #1f6b63;
+  background: var(--ok-bg);
+  color: var(--ok-text);
+}
+
+.solution__btn--vote {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--text-strong);
+}

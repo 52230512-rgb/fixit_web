@@ -1,8 +1,9 @@
 import { Wrench } from 'lucide-react'
 import { useLanguage } from '../../Context/context'
 import './Message.css'
+import SolutionCard from './SolutionCard'
  
-function Message({ message, onOption, optionsDisabled, selectedId }) {
+function Message({ message, onOption, optionsDisabled, selectedId, level }) {
   const { t } = useLanguage()
 
   if (message.role === 'user') {
@@ -23,30 +24,37 @@ function Message({ message, onOption, optionsDisabled, selectedId }) {
       <div className="message__avatar" aria-hidden="true">
         <Wrench size={18} />
       </div>
-      <div className="message__bubble message__bubble--bot">
-        <div className="message__text">{message.text}</div>
+     
+{message.type === 'solution' ? (
+  <SolutionCard message={message} level={level} />
+) : (
+  <div className="message__bubble message__bubble--bot">
+    <div className="message__text">{message.text}</div>
 
-        {message.type === 'question' && (
-          <div className="message__options">
-            {message.options.map((option) => (
-              <button
-                key={option.id}
-                className={
-                  selectedId === option.id
-                    ? 'message__option message__option--selected'
-                    : 'message__option'
-                }
-                disabled={optionsDisabled}
-                aria-pressed={selectedId === option.id}
-                onClick={() => onOption(option)}
-              >
-                {option.text}
-              </button>
-            ))}
-          </div>
-        )}
+    {message.type === 'question' && (
+      <div className="message__options">
+        {message.options.map((option) => (
+          <button
+            key={option.id}
+            className={
+              selectedId === option.id
+                ? 'message__option message__option--selected'
+                : 'message__option'
+            }
+            disabled={optionsDisabled}
+            aria-pressed={selectedId === option.id}
+            onClick={() => onOption(option)}
+          >
+            {option.text}
+          </button>
+        ))}
       </div>
-    </div>
+    )}
+  </div>
+)}
+
+      </div>
+    
   )
 }
 

@@ -3,7 +3,7 @@ import { useLanguage } from "../../Context/context";
 import Message from "./Message";
 import "./MessageList.css";
 
-function MessageList({ messages, isTyping, onOption }) {
+function MessageList({ messages, isTyping, onOption, level }) {
   const { t } = useLanguage();
   const listRef = useRef(null);
 
@@ -29,6 +29,7 @@ function MessageList({ messages, isTyping, onOption }) {
               onOption={onOption}
               optionsDisabled={!isLast || isTyping}
               selectedId={messages[index + 1]?.answerId}
+              level={level}
             />
           );
         })

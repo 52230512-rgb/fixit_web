@@ -108,6 +108,7 @@ function Assistant() {
             messages={messages}
             isTyping={typingId === activeId}
             onOption={handleOption}
+            level={level}
           />
 
           <div className="assistant__composer">...</div>
