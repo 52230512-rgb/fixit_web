@@ -96,7 +96,17 @@
   "chatUntitled": "New conversation",
     "emptyTitle": "What is going wrong?",
   "emptySub": "Describe the problem below, or attach a screenshot of the error.",
-  "imgAlt": "Attached image" 
+  "imgAlt": "Attached image",
+    "typing": "FixIt is typing",
+  "botIntro": "Let us investigate this. I will ask a few questions before suggesting anything.",
+  "botQuestion": "When does the problem happen?",
+  "qAlways": "All the time, even when I am not doing much",
+  "qApp": "Only when I use a specific app or program",
+  "qChange": "It started after an update or a change",
+  "cause_always": "Since it happens all the time, a background process or a system-level issue is likely. Next I would check what is running in the background.",
+  "cause_app": "Since it is tied to one app, the problem is likely in that app or its settings. Next I would check that it is up to date and try restarting it.",
+  "cause_change": "Since it began after a change, that update or new software is the likely trigger. Next I would check what changed and whether it can be rolled back safely.",
+  "demoReply": "This is a demo reply. The real assistant will answer here once the backend is connected."
 }
 
   
