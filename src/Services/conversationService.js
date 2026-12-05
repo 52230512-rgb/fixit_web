@@ -1,16 +1,19 @@
-export function createMessage({role, text, image = null}) {
+export function createMessage({role, text, image = null, ...extra}) {
     return{
         id: crypto.randomUUID(),
         role,
         text,
         image,
+        ...extra,
     }
 }
 
 export function createConversation (firstMessage = null){
+    const now = DataTransfer.now()
     return{
         id: crypto.randomUUID(),
-        createAt: Date.now(),
+        createAt: now,
+        updatedAt: now,
         messages : firstMessage ? [firstMessage] : [],
     }
 }
