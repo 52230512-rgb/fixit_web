@@ -31,3 +31,6 @@ export function toggleSaved(item) {
   write(next)
   return !exists
 }
+export function removeSaved(id) {
+  write(read().filter((item) => item.id !== id))
+}

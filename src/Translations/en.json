@@ -136,7 +136,16 @@
     "composerPlaceholder": "Send a message...",
   "send": "Send",
     "errReply": "Something went wrong while getting the answer. Please try again.",
-  "retry": "Try again"
+  "retry": "Try again",
+    "libTitle": "My Library",
+  "libSub": "Solutions you saved to come back to.",
+  "libSearch": "Search saved solutions...",
+  "libEmptyTitle": "Nothing saved yet",
+  "libEmptySub": "Save a solution from the assistant and it will show up here.",
+  "libOpenAssistant": "Open the assistant",
+  "libNoResults": "No saved solutions match your search.",
+  "libSavedOn": "Saved on",
+  "libDelete": "Delete"
 }
 
   
