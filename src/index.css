@@ -34,8 +34,17 @@ textarea:focus-visible {
 .container {
   max-width: var(--container);
   margin: 0 auto;
-  padding: 0 24px;
+  padding-inline: 24px;
 }
   body{
       padding-bottom: 60px;
   }
+  .app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__content {
+  flex: 1;
+}
