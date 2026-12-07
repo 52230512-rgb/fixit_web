@@ -86,27 +86,27 @@ function Hero() {
           </div>
 
           <p className="hero__hint">{t("imageFormats")}</p>
-        </div>
 
-        <div className="hero__prompts">
-          <div className="hero__prompts-label">{t("tryLabel")}</div>
+          <div className="hero__prompts">
+            <div className="hero__prompts-label">{t("tryLabel")}</div>
 
-          <div className="hero__prompts-list">
-            {promptKeys.map((key) => (
-              <button
-                key={key}
-                className="hero__prompt"
-                onClick={() => handlePrompt(t(key))}
-              >
-                {t(key)}
-              </button>
-            ))}
+            <div className="hero__prompts-list">
+              {promptKeys.map((key) => (
+                <button
+                  key={key}
+                  className="hero__prompt"
+                  onClick={() => handlePrompt(t(key))}
+                >
+                  {t(key)}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
 
-      <div className="hero__preview">
-        <ChatPreview />
+        <div className="hero__preview">
+          <ChatPreview />
+        </div>
       </div>
     </section>
   );

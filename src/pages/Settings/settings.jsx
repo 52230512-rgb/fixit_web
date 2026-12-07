@@ -18,7 +18,7 @@ function Row({ title, description, children }) {
 
 function settings() {
   const { t, lang, setLang } = useLanguage();
-  const { defaultLevel, updateSetting, resetSettings } = useSettings();
+  const { defaultLevel, theme, updateSetting, resetSettings } = useSettings();
 
   const handleReset = () => {
     resetSettings();
@@ -32,9 +32,6 @@ function settings() {
     }
   };
   const DEFAULTS = { defaultLevel: "beginner", theme: "dark" };
-  useEffect(() => {
-    document.documentElement.dataset.theme = settings.theme;
-  }, [settings.theme]);
   return (
     <main className="container settings">
       <header>

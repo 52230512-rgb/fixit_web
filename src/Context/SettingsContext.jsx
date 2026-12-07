@@ -3,7 +3,7 @@ import { createContext, useContext, useEffect, useState } from 'react'
 const SettingsContext = createContext(null)
 
 const STORAGE_KEY = 'fixit-settings'
-const DEFAULTS = { defaultLevel: 'beginner' }
+const DEFAULTS = { defaultLevel: 'beginner', theme: 'dark' }
 
 function loadSettings() {
   try {
@@ -20,8 +20,13 @@ export function SettingsProvider({ children }) {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(settings))
     } catch {
+      // التخزين ممنوع
     }
   }, [settings])
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = settings.theme
+  }, [settings.theme])
 
   const updateSetting = (key, value) => {
     setSettings((current) => ({ ...current, [key]: value }))

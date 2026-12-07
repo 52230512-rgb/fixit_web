@@ -14,35 +14,28 @@
 
   --accent: #4259ee;
   --accent-soft: #8fa8ff;
+  --on-accent: #ffffff;
   --success: #5ee6a8;
   --danger-bg: #3a1b2e;
   --danger-border: #7a3350;
   --danger-text: #ffc2d4;
 
-  --font-body: 'Inter', sans-serif;
-  --font-heading: 'Space Grotesk', sans-serif;
+  --card: #101730;
+  --icon-bg: #1d2850;
+  --ok-bg: #12303a;
+  --ok-text: #bff5e5;
+
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
 
   --radius: 16px;
   --radius-lg: 22px;
   --container: 1200px;
 
-    --card: #101730;
-    --icon-bg: #1d2850;
-
-      --ok-bg: #12303a;
-      --ok-text: #bff5e5;
-}
-
-[dir='rtl'] {
-  --font-body: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
-  --font-heading: 'IBM Plex Sans Arabic', sans-serif;
-}
-:root {
-  --on-accent: #ffffff; 
   color-scheme: dark;
 }
 
-[data-theme='light'] {
+[data-theme="light"] {
   --bg: #f5f7ff;
   --bg-deep: #eceffb;
   --bg-section: #e9edfb;
@@ -63,5 +56,15 @@
   --danger-border: #f0b4c5;
   --danger-text: #a3173f;
 
+  --card: #ffffff;
+  --icon-bg: #e3e8ff;
+  --ok-bg: #dff6ee;
+  --ok-text: #0d5c43;
+
   color-scheme: light;
+}
+
+[dir="rtl"] {
+  --font-body: "IBM Plex Sans Arabic", "Inter", sans-serif;
+  --font-heading: "IBM Plex Sans Arabic", sans-serif;
 }

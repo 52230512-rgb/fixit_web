@@ -6,8 +6,7 @@
   padding: 24px 28px;
   border-radius: 24px;
   background: #17214a;
-  border: 1px solid var(--border);
-  display: flex;
+  border: 1px solid #2b3868;  display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
@@ -19,19 +18,18 @@
   flex: 1 1 400px;
   min-width: 0;
 }
-
 .cta__title {
   margin: 0;
   font-family: var(--font-heading);
   font-size: 30px;
   letter-spacing: -0.6px;
-  color: var(--text-strong);
+  color: #ffffff;
 }
 
 .cta__sub {
   margin: 6px 0 0;
   font-size: 16px;
-  color: var(--text-muted);
+  color: #b4bee6;
 }
 
 .cta__btn {
@@ -41,7 +39,7 @@
   padding: 0 28px;
   border-radius: 12px;
   background: var(--accent);
-  color: var(--text-strong);
+  color: var(--on-accent);
   font-size: 16px;
   font-weight: 600;
 }
