@@ -2,19 +2,21 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Send } from "lucide-react";
 import { useLanguage } from "../../Context/context.jsx";
+import { useSettings } from "../../Context/SettingsContext";
 import ChatPreview from "../ChatPreview/ChatPreview";
 import ImageUpload from "../ImageUpload/ImageUpload";
-import LevelToggle from "../Common/LeveLToggle.jsx";
+import LevelToggle from "../Common/LevelToggle.jsx";
 import "./Hero.css";
 
 const promptKeys = ["prompt1", "prompt2", "prompt3", "prompt4", "prompt5"];
 
 function Hero() {
   const { t } = useLanguage();
+  const { defaultLevel } = useSettings();
   const navigate = useNavigate();
 
   const [problem, setProblem] = useState("");
-  const [level, setLevel] = useState("beginner");
+  const [level, setLevel] = useState(defaultLevel);
   const [showError, setShowError] = useState(false);
   const [image, setImage] = useState(null);
 
@@ -45,11 +47,12 @@ function Hero() {
         <div className="hero__main">
           <div className="hero__badge">
             <span className="hero__badge-dot" />
-            <span>{t("Bilingual AI tech assistant")}</span>
+            <span>{t("heroBadge")}</span>
           </div>
 
-          <h1 className="hero__title">{t("Describe it.Understand it. Fix it.")}</h1>
-          <p className="hero__subtitle">{t("Tell FixIt what is going wrong in your own words. It asks the right questions, reads your screenshots, and walks you to a fix at your level. What is the problem?")}</p>
+          <h1 className="hero__title">{t("heroTitle")}</h1>
+
+          <p className="hero__subtitle">{t("heroSub")}</p>
 
           <div className="hero__card">
             <label htmlFor="problem" className="hero__label">
@@ -67,43 +70,43 @@ function Hero() {
 
             {showError && (
               <div className="hero__error" role="alert">
-                {t("errEmpty")}
+                {t("errorMessage")}
               </div>
             )}
 
             <div className="hero__actions">
               <ImageUpload image={image} onChange={setImage} />
               <LevelToggle value={level} onChange={setLevel} />
+            </div>
 
-              <button className="hero__start" onClick={handleStart}>
-                <span>{t("start")}</span>
-                <Send size={18} aria-hidden="true" />
+            <button className="hero__start" onClick={handleStart}>
+              <span>{t("start")}</span>
+              <Send size={18} aria-hidden="true" />
+            </button>
+          </div>
+
+          <p className="hero__hint">{t("imageFormats")}</p>
+        </div>
+
+        <div className="hero__prompts">
+          <div className="hero__prompts-label">{t("tryLabel")}</div>
+
+          <div className="hero__prompts-list">
+            {promptKeys.map((key) => (
+              <button
+                key={key}
+                className="hero__prompt"
+                onClick={() => handlePrompt(t(key))}
+              >
+                {t(key)}
               </button>
-            </div>
-
-            <p className="hero__hint">{t("imageFormats")}</p>
-          </div>
-
-          <div className="hero__prompts">
-            <div className="hero__prompts-label">{t("tryLabel")}</div>
-
-            <div className="hero__prompts-list">
-              {promptKeys.map((key) => (
-                <button
-                  key={key}
-                  className="hero__prompt"
-                  onClick={() => handlePrompt(t(key))}
-                >
-                  {t(key)}
-                </button>
-              ))}
-            </div>
+            ))}
           </div>
         </div>
+      </div>
 
-        <div className="hero__preview">
-          <ChatPreview />
-        </div>
+      <div className="hero__preview">
+        <ChatPreview />
       </div>
     </section>
   );

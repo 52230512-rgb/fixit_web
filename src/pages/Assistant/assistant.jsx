@@ -2,19 +2,21 @@ import { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useLanguage } from "../../Context/context";
 import { useConversations } from "../../Context/ConversationsContext";
+import { useSettings } from "../../Context/SettingsContext";
 import Sidebar from "../../components/Sidebar/Sidebar";
-import LevelToggle from "../../components/Common/LeveLToggle";
+import LevelToggle from "../../components/Common/LevelToggle";
 import MessageList from "../../components/Chat/MessageList";
 import ChatInput from "../../components/Chat/ChatInput";
 import {
   createMessage,
   getConversationTitle,
 } from "../../Services/conversationService";
-import { getReply } from "../../Servicess/chatService";
+import { getReply } from "../../Services/chatService";
 import "./Assistant.css";
 
 function Assistant() {
   const { t, lang } = useLanguage();
+  const { defaultLevel } = useSettings();
   const location = useLocation();
   const navigate = useNavigate();
   const incoming = location.state;
@@ -28,7 +30,7 @@ function Assistant() {
     addMessage,
   } = useConversations();
 
-  const [level, setLevel] = useState(incoming?.level ?? "beginner");
+  const [level, setLevel] = useState(incoming?.level ?? defaultLevel);
   const [typingId, setTypingId] = useState(null);
   const [failed, setFailed] = useState(null);
   const handledRef = useRef(false);

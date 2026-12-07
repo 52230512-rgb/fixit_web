@@ -19,7 +19,7 @@ export const LanguageProvider = ({ children }) => {
   const toggleLang = () =>
     setLang((current) => (current === "en" ? "ar" : "en"));
   return (
-    <LanguageContext.Provider value={{ lang, toggleLang, t }}>
+    <LanguageContext.Provider value={{ lang, setLang, t ,toggleLang}}>
       {children}
     </LanguageContext.Provider>
   );
