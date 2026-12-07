@@ -8,7 +8,7 @@ import { getSavedSolutions, removeSaved } from "../../Services/storageServices";
 import ConfirmDialog from "../../components/Common/ConfirmDialog";
 import "./Library.css";
 
-function Library() {
+function library() {
   const { t, lang } = useLanguage();
   const navigate = useNavigate();
   const { conversations, selectConversation, deleteConversation } =
@@ -18,6 +18,7 @@ function Library() {
   const [items, setItems] = useState(() => getSavedSolutions());
   const [query, setQuery] = useState("");
   const [chatToDelete, setChatToDelete] = useState(null);
+  const [savedToDelete, setSavedToDelete] = useState(null);
   const q = query.trim().toLowerCase();
 
   const formatDate = (timestamp) =>
@@ -53,9 +54,12 @@ function Library() {
     setQuery("");
   };
 
-  const handleDeleteSaved = (id) => {
-    removeSaved(id);
-    setItems((current) => current.filter((item) => item.id !== id));
+  const handleDeleteSaved = (id) => setSavedToDelete(id);
+
+  const confirmDeleteSaved = () => {
+    removeSaved(savedToDelete);
+    setItems((current) => current.filter((item) => item.id !== savedToDelete));
+    setSavedToDelete(null);
   };
 
   const handleOpenChat = (id) => {
@@ -206,6 +210,7 @@ function Library() {
           ))}
         </div>
       )}
+
       <ConfirmDialog
         open={chatToDelete !== null}
         title={t("libDeleteTitle")}
@@ -215,8 +220,20 @@ function Library() {
         onConfirm={confirmDeleteChat}
         onCancel={() => setChatToDelete(null)}
       />
+
+      <ConfirmDialog
+        open={savedToDelete !== null}
+        title={t("Delete all my saved solutions")}
+        message={t(
+          "Delete all saved solutions from this browser? This cannot be undone.",
+        )}
+        confirmLabel={t("dialogDelete")}
+        cancelLabel={t("dialogCancel")}
+        onConfirm={confirmDeleteSaved}
+        onCancel={() => setSavedToDelete(null)}
+      />
     </main>
   );
 }
 
-export default Library;
+export default library;

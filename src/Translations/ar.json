@@ -176,7 +176,9 @@
   "themeLight": "فاتح",
     "dialogCancel": "إلغاء",
       "libDeleteTitle": "حذف المحادثة",
-  "dialogDelete": "حذف"
+  "dialogDelete": "حذف",
+  "Delete all my saved solutions":"احذف كل الحلول المحفوظة",
+  "Delete all saved solutions from this browser? This cannot be undone.":"تحذف كل الحلول المحفوظة من هالمتصفح؟ ما فيك ترجّعها."
 }
 
 

@@ -174,7 +174,9 @@
   "themeLight": "Light",
     "dialogCancel": "Cancel",
       "libDeleteTitle": "Delete conversation",
-  "dialogDelete": "Delete"
+  "dialogDelete": "Delete",
+  "Delete all my saved solutions":"Delete all my saved solutions",
+  "Delete all saved solutions from this browser? This cannot be undone.":"Delete all saved solutions from this browser? This cannot be undone."
 }
 
   
