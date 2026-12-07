@@ -47,7 +47,7 @@ function Hero() {
         <div className="hero__main">
           <div className="hero__badge">
             <span className="hero__badge-dot" />
-            <span>{t("heroBadge")}</span>
+            <span>{t("Bilingual AI tech assistant")}</span>
           </div>
 
           <h1 className="hero__title">
