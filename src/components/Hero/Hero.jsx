@@ -50,9 +50,15 @@ function Hero() {
             <span>{t("heroBadge")}</span>
           </div>
 
-          <h1 className="hero__title">{t("heroTitle")}</h1>
+          <h1 className="hero__title">
+            {t("Describe it. Understand it. Fix it.")}
+          </h1>
 
-          <p className="hero__subtitle">{t("heroSub")}</p>
+          <p className="hero__subtitle">
+            {t(
+              "Tell FixIt what is going wrong in your own words. It asks the right questions, reads your screenshots, and walks you to a fix at your level. What is the problem?",
+            )}
+          </p>
 
           <div className="hero__card">
             <label htmlFor="problem" className="hero__label">
