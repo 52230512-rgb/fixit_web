@@ -37,3 +37,31 @@
   --font-body: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
   --font-heading: 'IBM Plex Sans Arabic', sans-serif;
 }
+:root {
+  --on-accent: #ffffff; 
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg: #f5f7ff;
+  --bg-deep: #eceffb;
+  --bg-section: #e9edfb;
+  --surface: #ffffff;
+  --surface-2: #eef1ff;
+  --border: #c5cdee;
+  --border-soft: #dbe1f5;
+
+  --text: #1f2850;
+  --text-strong: #0b1230;
+  --text-muted: #46517e;
+  --text-dim: #66719d;
+
+  --accent: #4259ee;
+  --accent-soft: #3448d6;
+  --success: #12805a;
+  --danger-bg: #ffe9ef;
+  --danger-border: #f0b4c5;
+  --danger-text: #a3173f;
+
+  color-scheme: light;
+}

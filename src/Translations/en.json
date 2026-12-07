@@ -167,7 +167,11 @@
   "setResetDesc": "Back to English and Beginner level.",
   "setClear": "Delete all my data",
   "setClearDesc": "Removes all conversations and saved solutions.",
-  "setClearConfirm": "Delete all conversations and saved solutions from this browser? This cannot be undone."
+  "setClearConfirm": "Delete all conversations and saved solutions from this browser? This cannot be undone.",
+    "setTheme": "Appearance",
+  "setThemeDesc": "Choose a dark or light look.",
+  "themeDark": "Dark",
+  "themeLight": "Light"
 }
 
   

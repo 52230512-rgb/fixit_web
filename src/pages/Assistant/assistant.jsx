@@ -11,7 +11,7 @@ import {
   createMessage,
   getConversationTitle,
 } from "../../Services/conversationService";
-import { getReply } from "../../Services/chatService";
+import { getReply } from "../../Servicess/chatService";
 import "./Assistant.css";
 
 function Assistant() {
