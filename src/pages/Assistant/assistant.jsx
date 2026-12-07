@@ -10,7 +10,7 @@ import {
   createMessage,
   getConversationTitle,
 } from "../../Services/conversationService";
-import { getReply } from "../../services/chatService";
+import { getReply } from "../../Servicess/chatService";
 import "./Assistant.css";
 
 function Assistant() {
