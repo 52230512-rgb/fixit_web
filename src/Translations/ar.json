@@ -147,7 +147,17 @@
   "libOpenAssistant": "افتح المساعد",
   "libNoResults": "ما في حلول محفوظة بتطابق بحثك.",
   "libSavedOn": "انحفظ بتاريخ",
-  "libDelete": "حذف"
+  "libDelete": "حذف",
+    "imgNotKept": "صورة ما انحفظت",
+      "libTabSaved": "الحلول المحفوظة",
+  "libTabChats": "المحادثات",
+  "libSearchChats": "ابحث بالمحادثات...",
+  "libChatsEmptyTitle": "ما في محادثات لسا",
+  "libChatsEmptySub": "ابدأ وحدة مع المساعد وبتظهر هون.",
+  "libOpen": "فتح",
+  "libMessages": "رسائل",
+  "libUpdated": "آخر تحديث",
+  "libConfirmDelete": "تحذف هالمحادثة؟ ما فيك ترجّعها."
 }
 
 

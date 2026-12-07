@@ -1,5 +1,5 @@
 const KEY = 'fixed-saved-solutions'
-
+const CONVERSATIONS_KEY = 'fixit-conversations'
 function read() {
   try {
     return JSON.parse(localStorage.getItem(KEY)) ?? []
@@ -33,4 +33,28 @@ export function toggleSaved(item) {
 }
 export function removeSaved(id) {
   write(read().filter((item) => item.id !== id))
+}
+export function localCoversations(){
+   try {
+    const data = JSON.parse(localStorage.getItem(CONVERSATIONS_KEY))
+    return Array.isArray(data) ? data : []
+  } catch {
+    return []
+  }
+}
+export function savedConversations(conversations){
+   const clean = conversations
+    .filter((c) => c.messages.length > 0)
+    .map((c) => ({
+      ...c,
+      messages: c.messages.map((m) => ({
+        ...m,
+        image: m.image ? { name: m.image.name } : null,
+      })),
+    }))
+
+  try {
+    localStorage.setItem(CONVERSATIONS_KEY, JSON.stringify(clean))
+  } catch {
+  }
 }

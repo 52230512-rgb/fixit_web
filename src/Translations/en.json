@@ -145,7 +145,17 @@
   "libOpenAssistant": "Open the assistant",
   "libNoResults": "No saved solutions match your search.",
   "libSavedOn": "Saved on",
-  "libDelete": "Delete"
+  "libDelete": "Delete",
+    "imgNotKept": "Image not kept",
+      "libTabSaved": "Saved solutions",
+  "libTabChats": "Conversations",
+  "libSearchChats": "Search conversations...",
+  "libChatsEmptyTitle": "No conversations yet",
+  "libChatsEmptySub": "Start one with the assistant and it will show up here.",
+  "libOpen": "Open",
+  "libMessages": "messages",
+  "libUpdated": "Updated",
+  "libConfirmDelete": "Delete this conversation? This cannot be undone."
 }
 
   

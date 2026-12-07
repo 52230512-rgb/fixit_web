@@ -4,12 +4,15 @@ import { BrowserRouter } from 'react-router-dom'
 import App from './App.jsx'
 import './index.css'
 import { LanguageProvider } from './Context/context.jsx'
+import { ConversationsProvider } from './Context/ConversationsContext.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <LanguageProvider>
+    <LanguageProvider>    
       <BrowserRouter>
+      <ConversationsProvider>
         <App />
+     </ConversationsProvider>
       </BrowserRouter>
     </LanguageProvider>
   </StrictMode>,

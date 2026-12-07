@@ -92,3 +92,10 @@
   color: var(--text-strong);
   opacity: 1;
 }
+.message__image-missing {
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 13px;
+}
