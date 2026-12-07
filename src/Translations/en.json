@@ -171,7 +171,8 @@
     "setTheme": "Appearance",
   "setThemeDesc": "Choose a dark or light look.",
   "themeDark": "Dark",
-  "themeLight": "Light"
+  "themeLight": "Light",
+    "dialogCancel": "Cancel"
 }
 
   

@@ -173,7 +173,8 @@
     "setTheme": "المظهر",
   "setThemeDesc": "اختاري مظهر داكن أو فاتح.",
   "themeDark": "داكن",
-  "themeLight": "فاتح"
+  "themeLight": "فاتح",
+    "dialogCancel": "إلغاء"
 }
 
 
