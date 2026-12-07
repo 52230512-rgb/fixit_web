@@ -172,7 +172,9 @@
   "setThemeDesc": "Choose a dark or light look.",
   "themeDark": "Dark",
   "themeLight": "Light",
-    "dialogCancel": "Cancel"
+    "dialogCancel": "Cancel",
+      "libDeleteTitle": "Delete conversation",
+  "dialogDelete": "Delete"
 }
 
   

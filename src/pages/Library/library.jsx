@@ -5,6 +5,7 @@ import { useLanguage } from "../../Context/context";
 import { useConversations } from "../../Context/ConversationsContext";
 import { getConversationTitle } from "../../Services/conversationService";
 import { getSavedSolutions, removeSaved } from "../../Services/storageServices";
+import ConfirmDialog from "../../components/Common/ConfirmDialog";
 import "./Library.css";
 
 function Library() {
@@ -16,7 +17,7 @@ function Library() {
   const [tab, setTab] = useState("saved");
   const [items, setItems] = useState(() => getSavedSolutions());
   const [query, setQuery] = useState("");
-
+  const [chatToDelete, setChatToDelete] = useState(null);
   const q = query.trim().toLowerCase();
 
   const formatDate = (timestamp) =>
@@ -62,8 +63,11 @@ function Library() {
     navigate("/assistant");
   };
 
-  const handleDeleteChat = (id) => {
-    if (window.confirm(t("libConfirmDelete"))) deleteConversation(id);
+  const handleDeleteChat = (id) => setChatToDelete(id);
+
+  const confirmDeleteChat = () => {
+    deleteConversation(chatToDelete);
+    setChatToDelete(null);
   };
 
   return (
@@ -202,6 +206,15 @@ function Library() {
           ))}
         </div>
       )}
+      <ConfirmDialog
+        open={chatToDelete !== null}
+        title={t("libDeleteTitle")}
+        message={t("libConfirmDelete")}
+        confirmLabel={t("dialogDelete")}
+        cancelLabel={t("dialogCancel")}
+        onConfirm={confirmDeleteChat}
+        onCancel={() => setChatToDelete(null)}
+      />
     </main>
   );
 }

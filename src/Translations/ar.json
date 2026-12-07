@@ -174,7 +174,9 @@
   "setThemeDesc": "اختاري مظهر داكن أو فاتح.",
   "themeDark": "داكن",
   "themeLight": "فاتح",
-    "dialogCancel": "إلغاء"
+    "dialogCancel": "إلغاء",
+      "libDeleteTitle": "حذف المحادثة",
+  "dialogDelete": "حذف"
 }
 
 
