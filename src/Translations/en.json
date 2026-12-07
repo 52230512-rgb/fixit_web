@@ -155,7 +155,19 @@
   "libOpen": "Open",
   "libMessages": "messages",
   "libUpdated": "Updated",
-  "libConfirmDelete": "Delete this conversation? This cannot be undone."
+  "libConfirmDelete": "Delete this conversation? This cannot be undone.",
+    "setSub": "Make FixIt work the way you like.",
+  "setLanguage": "Language",
+  "setLanguageDesc": "Interface language and text direction.",
+  "setLevel": "Default explanation level",
+  "setLevelDesc": "Used when you start a new conversation. You can still change it any time inside the chat.",
+  "setData": "Your data",
+  "setDataDesc": "Everything is stored in this browser only.",
+  "setReset": "Reset settings",
+  "setResetDesc": "Back to English and Beginner level.",
+  "setClear": "Delete all my data",
+  "setClearDesc": "Removes all conversations and saved solutions.",
+  "setClearConfirm": "Delete all conversations and saved solutions from this browser? This cannot be undone."
 }
 
   

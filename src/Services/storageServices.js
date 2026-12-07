@@ -61,3 +61,9 @@ export function saveConversations(conversations) {
     localStorage.setItem(CONVERSATIONS_KEY, JSON.stringify(clean));
   } catch {}
 }
+export function clearAllData() {
+  try {
+    localStorage.removeItem(SAVED_KEY);
+    localStorage.removeItem(CONVERSATIONS_KEY);
+  } catch {}
+}
